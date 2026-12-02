@@ -1,4 +1,4 @@
-# PRESENT-80 encryption core: interface specification (v3b)
+# PRESENT-80 encryption core: interface specification (final design, v2)
 
 Tiny Tapeout, 1×1 tile, SkyWater 130 nm. Top module: `tt_um_present`.
 
@@ -9,10 +9,8 @@ Encrypts one 64-bit plaintext block with an 80-bit key using PRESENT-80
 Round-based architecture: one round per clock cycle, 31 cycles per block.
 The final key addition is applied on the 8-bit output path.
 
-Version 3b changes only the inside of the chip, not this interface: `busy`
-is duplicated, one copy per 16 register bits, and each group decodes its own
-shift enable from its own copy, so no control signal drives more than one
-group (see `hw/present_core.v`). Timing and behaviour are identical to v2.
+This interface is the same in every version (v1, v2, v3a, v3b); the versions differ only inside
+the chip. The final design is v2 (`hw/present_core.v`, git tag `final`).
 
 ## Pins
 

@@ -25,7 +25,7 @@ post-layout gate-level netlist.
 | `results/verification/` | Simulation and gate-level logs, results.xml, sabotage test |
 | `results/figures/` | Clock-sweep figures |
 | `tools/` | `build_project.py`, `collect_metrics.py`, `plot_clock_sweep.py` |
-| `logbook/` | Session logbook |
+| `logbook/` | Logbook (LaTeX source `5B2_logbook.tex` and figures) |
 
 ## Version history (tags)
 
