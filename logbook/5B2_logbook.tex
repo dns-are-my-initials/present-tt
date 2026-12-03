@@ -1213,7 +1213,7 @@ left and why.}
 % =====================================================================
 \entry{1-2 December 2026}{Final Project Set-up and Reproducibility}
 
-\goal Place the final design (v2) in a clean Vulkos project with every test, and confirm that it
+\goal Place the final design in a clean Vulkos project with every test, and confirm that it
 reproduces.
 
 \results The fresh project's LibreLane run was identical in all 311 metrics to the runs of 26 November and
@@ -1433,7 +1433,7 @@ v3a & \multicolumn{5}{l}{failed: DPL-0036 after 216 hold buffers} \\
 v3b & 89.0\,\% & 168 & 10.03 & 414 & 3.714 \\
 v2, exclude clkdlybuf4s25 & 89.2\,\% & 166 & 4.52 & 218 & 3.683 \\
 v3b, exclude clkdlybuf4s25 & 89.0\,\% & 168 & 8.95 & 364 & 3.734 \\
-v2 final, fresh project (identical) & 89.3\,\% & 166 & 6.42 & 274 & 3.681 \\
+final design, fresh project (identical) & 89.3\,\% & 166 & 6.42 & 274 & 3.681 \\
 clock 10\,ns & 89.2\,\% & 115 & $-2.81$ & 306 & 7.347 \\
 clock 12.5\,ns & 89.3\,\% & 166 & $-1.12$ & 300 & 5.893 \\
 clock 15\,ns & 89.3\,\% & 166 & 1.38 & 300 & 4.911 \\
@@ -1491,12 +1491,12 @@ Git tag & Design \\
 \code{v2} & area-reduced design that fits and signs off \\
 \code{v3a-did-not-fit} & low-fanout control, registered commands, input register \\
 \code{v3b-faster} & \code{busy} duplicated only \\
-\code{final} & v2 with \code{PL_TARGET_DENSITY_PCT} 77 \\
+\code{final} & final design: the v2 architecture with \code{PL_TARGET_DENSITY_PCT} 77 \\
 \bottomrule
 \end{tabularx}
 \end{center}
 The project was developed in Vulkos from Day 1. Commits were made on 2 December 2026. Main folders: \code{model/} (Python), \code{hw/} (Verilog and archive), \code{test/}
-(cocotb), \code{vulkos_project_v2/} (the exact final Vulkos project), \code{results/} (runs, analysis,
+(cocotb), \code{vulkos_project_final/} (the exact final Vulkos project), \code{results/} (runs, analysis,
 verification, figures), \code{tools/} (scripts).
 
 \end{document}

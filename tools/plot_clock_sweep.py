@@ -11,7 +11,7 @@ import matplotlib.pyplot as plt
 
 ROOT = Path(__file__).resolve().parent.parent
 RUNS = {10: "07_clk10", 12.5: "08_clk12p5",
-        15: "09_clk15", 20: "06_v2_fresh_project", 25: "10_clk25"}
+        15: "09_clk15", 20: "06_final_fresh_project", 25: "10_clk25"}
 BLUE, TEXT, TEXT2, GRID, FAIL = "#257de0", "#191919", "#666666", "#e5e5e5", "#c4314b"
 OUT = ROOT / "results" / "figures"; OUT.mkdir(parents=True, exist_ok=True)
 

@@ -1,4 +1,4 @@
-# PRESENT-80 encryption core: interface specification (final design, v2)
+# PRESENT-80 encryption core: interface specification (final design)
 
 Tiny Tapeout, 1×1 tile, SkyWater 130 nm. Top module: `tt_um_present`.
 
@@ -10,7 +10,7 @@ Round-based architecture: one round per clock cycle, 31 cycles per block.
 The final key addition is applied on the 8-bit output path.
 
 This interface is the same in every version (v1, v2, v3a, v3b); the versions differ only inside
-the chip. The final design is v2 (`hw/present_core.v`, git tag `final`).
+the chip. The final design is in `hw/present_core.v` (git tag `final`).
 
 ## Pins
 
