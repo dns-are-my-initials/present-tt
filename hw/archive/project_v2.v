@@ -1,4 +1,3 @@
-// Vulkos project file: paste this whole file into src/project.v.
 // The full PRESENT-80 chip, core version 2 (area-reduced).
 // Top module: tt_um_present (DESIGN_NAME in config.json).
 
