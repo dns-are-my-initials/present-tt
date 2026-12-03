@@ -1,6 +1,4 @@
-# Makefile for the Vulkos cocotb tool (version 3). Save it as "Makefile" in the
-# PROJECT ROOT. Vulkos runs plain `make` with no options, so the
-# RTL / gate-level switch is the GATES line below.
+# Makefile for the Vulkos cocotb tool. 
 #
 # Expects in the project:  src/project.v
 #                          test/cocotb_top.v  test/test.py  test/present.py
