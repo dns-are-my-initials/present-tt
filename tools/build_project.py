@@ -1,4 +1,4 @@
-"""Concatenate the hw/ source files into one vulkos/project.v (Vulkos src/project.v).
+"""Concatenate the hw/ source files into one 5B2_final/src/project.v (Vulkos src/project.v).
 
 Usage: python3 tools/build_project.py [version label]
 """
@@ -18,5 +18,5 @@ for f in FILES:
     text = (ROOT / "hw" / f).read_text()
     text = re.sub(r"^`default_nettype\s+\w+\s*\n", "", text, flags=re.M)   # one at the top only
     out += [f"// ===================== hw/{f} =====================", text.rstrip(), ""]
-(ROOT / "vulkos" / "project.v").write_text("\n".join(out) + "\n")
-print("wrote vulkos/project.v from", len(FILES), "files")
+(ROOT / "5B2_final" / "src" / "project.v").write_text("\n".join(out) + "\n")
+print("wrote 5B2_final/src/project.v from", len(FILES), "files")

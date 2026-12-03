@@ -28,7 +28,7 @@ Every encryption also checks busy lasts exactly 31 cycles.
 
 | Run | Netlist | Result |
 |---|---|---|
-| RTL | `vulkos/project.v` | 10/10 pass, incl. 1000 random encryptions (seed 2026) |
+| RTL | `5B2_final/src/project.v` | 10/10 pass, incl. 1000 random encryptions (seed 2026) |
 | Gate level | final post-layout netlist `final/pnl/tt_um_present.pnl.v` (2,089 cells, with power pins) | 10/10 pass, incl. 200 random (seed 2026) |
 | Gate level, in Vulkos | same netlist, Icarus 12.0 (stable) + cocotb 2.1.0 | 10/10 pass, identical simulated times to the local run |
 | Gate level, extra | same | 2000 random encryptions (seed 7): pass |

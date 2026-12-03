@@ -4,7 +4,7 @@ A round-based implementation of the PRESENT-80 lightweight block cipher
 (Bogdanov et al., CHES 2007) in one Tiny Tapeout 1x1 tile, SkyWater SKY130,
 hardened with LibreLane (through Vulkos).
 
-**Final design** (`vulkos_project_final/`, git tag `final`).
+**Final design** (`5B2_final/`, git tag `final`).
 89.3 % of the tile; timing met at all 9 corners (worst setup slack +6.42 ns at
 ss_100C_1v60, i.e. about 73 MHz possible, run at 50 MHz); 3.68 mW; DRC 0, LVS 0, antenna 0.
 Verified by a Verilog testbench and 11 cocotb tests on both the RTL and the
@@ -17,8 +17,7 @@ post-layout gate-level netlist.
 | `model/` | Python golden model (`present.py`, matches the paper's 4 test vectors) and pytest tests; generators for the Verilog testbenches |
 | `hw/` | Verilog source (final design) and unit testbenches; `hw/archive/` holds every other version |
 | `test/` | cocotb suite (RTL and gate level), Makefiles, bundled SkyWater cell models |
-| `vulkos_project_final/` | **The final Vulkos project, exactly as run**: config.json, Makefile, src/, tb/, test/ |
-| `vulkos/` | Working copy used while developing |
+| `5B2_final/` | **The final design for evaluation**: the Vulkos project exactly as run (config.json, Makefile, src/, tb/, test/) plus its layout images, metrics and logs |
 | `docs/` | Interface specification |
 | `results/runs/` | Every LibreLane run: metrics.json + a one-line description, comparison tables |
 | `results/analysis/` | Slew/fanout analysis, area breakdown vs the PRESENT paper, v3 pre-checks |
@@ -49,4 +48,4 @@ cd test && make GATES=yes                      # cocotb on the gate-level netlis
 python3 tools/collect_metrics.py               # table of every LibreLane run
 python3 tools/plot_clock_sweep.py              # clock-sweep figures
 ```
-In Vulkos: create a project from `vulkos_project_final/`, then Simulate, Tools -> cocotb, Run LibreLane.
+In Vulkos: create a project from `5B2_final/`, then Simulate, Tools -> cocotb, Run LibreLane.

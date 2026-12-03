@@ -10,9 +10,9 @@
 SIM ?= icarus
 TOPLEVEL_LANG ?= verilog
 
-# The exact file that is hardened: in this repo vulkos/project.v,
+# The exact file that is hardened: in this repo 5B2_final/src/project.v,
 # in a Tiny Tapeout GitHub repo src/project.v.
-SRC_DIR ?= $(PWD)/../vulkos
+SRC_DIR ?= $(PWD)/../5B2_final/src
 PROJECT_SOURCES = project.v
 
 ifneq ($(GATES),yes)
