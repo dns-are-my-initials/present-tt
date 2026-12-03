@@ -10,6 +10,6 @@ The layout itself is `tt_um_present.gds`.
 - Thin blue lines: signal wires on the metal layers above the cells.
 - Short stubs on the left, right and top edges: the Tiny Tapeout I/O pins.
 
-**`layout_gds_view.png`** (magenta)
+**`layout_gds_view.png`**
 - The same layout drawn directly from the GDS file; each colour is a different manufacturing layer
   (diffusion, polysilicon, metals, vias). It looks dense because the tile is 89 % full.
