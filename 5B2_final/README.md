@@ -47,5 +47,5 @@ This folder is the complete Vulkos project used for the final LibreLane run, plu
 
 Each strobe must be at least 3 clock cycles high and 3 low (2-flip-flop synchronisers and edge detectors).
 
-The full design history (v1, v3a, v3b), the reference model, all runs and analyses are in the rest of the
-repository; the logbook is `5B2_logbook.pdf` / `logbook/5B2_logbook.tex`.
+The full design history, the reference model, all runs and analyses are in the rest of the
+repository; the logbook is `5B2_logbook.pdf`.
