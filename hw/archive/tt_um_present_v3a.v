@@ -11,7 +11,6 @@
  *   uio[7:6]     unused     (out, 0)
  *   uo_out[7:0]  ciphertext byte
  *
- * See docs/spec.md.
  */
 
 `default_nettype none
